@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <style>
+      body {
+        display: flex;
+        font-family: Arial, sans-serif;
+        margin: 10vh;
+        padding: 10%;
+        overflow: hidden;
+        text-align: center;
+      }
+      .scrollable-text {
+        position: absolute;
+        white-space: nowrap;
+        animation: scrolltext 10s linear infinite;
+      }
+      .blinking-text {
+        animation: blinktext 20s alternate infinite;
+      }
+      @keyframes scrolltext {
+        0% {
+          transform: translateX(100%);
+        }
+        100% {
+          transform: translateX(-100%);
+        }
+      }
+      @keyframes blinktext {
+        0%,
+        100% {
+          opacity: 1;
+        }
+        50% {
+          opacity: 0;
+        }
+      }
+    </style>
+    <title>CSS animation demo</title>
+  </head>
+  <body>
+    <div class="scrollable-text">
+      this is a scrollable text scrolls from left to right.
+    </div>
+    <div class="blinking-text">
+      <p style="color: brown">
+        this is a blinking text that blinks at regular interval
+      </p>
+    </div>
+  </body>
+</html>
